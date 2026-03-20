@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="InventarioLib/InventarioLib.csproj" Id="6dac653d-fcd9-4601-9dcb-5837ee028690" />
+  <Project Path="InvetarioApp/InvetarioApp.csproj" Id="3f109524-8824-4a5d-8f3c-880d32d6f10f" />
+</Solution>
